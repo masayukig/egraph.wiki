@@ -1,0 +1,30 @@
+Architecture
+=============
+
+As a first step, egraph just reads json data which comes from kurashi.tepco.co.jp with https://github.com/masayukig/tepco-watt-stats . It doesn't have a feature making and storing JSON data.
+
+And also, egraph has a feature drawing graphs. So, this project might be written by HTML/Javascript/CSS.
+
+So, this is mostly a frontend project.
+
+But if it works well, adding api server w/ flask is one possible good option for a second step.
+
+Technology
+=============
+
+JavaScript
+------------
+
+* `d3.js <https://d3js.org/>`_ or `nvd3.js <http://nvd3.org/>`_
+* other framework?
+
+HTML/CSS
+------------
+
+* `Bootstrap(?) <https://getbootstrap.com/>`_
+* Some other options...
+
+  * `ng-bootstrap <https://ng-bootstrap.github.io/#/home>`_
+  * `angular-ui <https://angular-ui.github.io/bootstrap/>`_
+
+
