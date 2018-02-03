@@ -1,13 +1,13 @@
 Architecture
 =============
 
-As a first step, egraph just reads json data which comes from kurashi.tepco.co.jp with https://github.com/masayukig/tepco-watt-stats . It doesn't have a feature making and storing JSON data.
+As a first step, egraph just reads json data which comes from kurashi.tepco.co.jp with https://github.com/masayukig/tepco-watt-stats . It doesn't have a feature making and storing JSON and CSV data.
 
 And also, egraph has a feature drawing graphs. So, this project might be written by HTML/Javascript/CSS.
 
 So, this is mostly a frontend project.
 
-But if it works well, adding api server w/ flask is one possible good option for a second step.
+But if it works well, adding api server w/ flask is one possible good option for a second step. But the data is not so big. We don't need to have such an API server. But it might be fun :)
 
 Technology
 =============
